@@ -1,0 +1,46 @@
+{
+  "fictional": true,
+  "name": "Гараж 24",
+  "city": "Харків",
+  "bays": 4,
+  "hours": "пн–сб 09:00–19:00",
+  "address": null,
+  "phone": null,
+  "services": [
+    {
+      "name": "Заміна масла",
+      "price_from_uah": 600
+    },
+    {
+      "name": "Діагностика ходової",
+      "price_from_uah": 400
+    },
+    {
+      "name": "Розвал-сходження",
+      "price_from_uah": 800
+    },
+    {
+      "name": "Шиномонтаж",
+      "price_from_uah": 500
+    },
+    {
+      "name": "Перевірка гальм",
+      "price_from_uah": null
+    },
+    {
+      "name": "Заміна фільтрів",
+      "price_from_uah": null
+    },
+    {
+      "name": "Діагностика авто",
+      "price_from_uah": null
+    },
+    {
+      "name": "Заміна технічних рідин",
+      "price_from_uah": null
+    }
+  ],
+  "promotions": null,
+  "warranty": null,
+  "reviews": null
+}
